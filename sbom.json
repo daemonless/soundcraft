@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-24T11:18:51Z",
+  "generated": "2026-11-29T08:42:44Z",
   "image": "soundcraft",
   "tags": {
     "latest-amd64": {
-      "app_version": "0.20.1",
+      "app_version": "0.21.0",
       "arch": "amd64",
-      "generated": "2026-11-24T11:18:23Z",
+      "generated": "2026-11-29T08:42:17Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -252,7 +252,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.132"
+            "version": "3.134"
           },
           {
             "licenses": [
@@ -266,7 +266,7 @@
               "BSD2CLAUSE"
             ],
             "name": "nginx",
-            "version": "1.30.6_18,3"
+            "version": "1.30.7_2,3"
           },
           {
             "licenses": [
