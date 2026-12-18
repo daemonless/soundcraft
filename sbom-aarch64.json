@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-15T19:48:26Z",
+  "generated": "2026-12-18T00:14:28Z",
   "image": "soundcraft",
   "tags": {
     "latest-aarch64": {
       "app_version": "0.21.0",
       "arch": "aarch64",
-      "generated": "2026-12-15T19:47:25Z",
+      "generated": "2026-12-18T00:13:26Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
